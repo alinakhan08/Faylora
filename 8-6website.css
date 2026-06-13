@@ -1,0 +1,138 @@
+::selection{
+    color: black;
+    background-color: rgba(197, 243, 228, 0.63);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main {
+    flex: 1;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #212529;
+    background-color: #d4c29e;
+     display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4, .logo {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Colors & Accents */
+.text-gold {
+    color: #b18619 !important;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #111 !important;
+    text-decoration: none;
+}
+nav{
+    border-bottom: 3px solid rgb(75, 31, 31);
+}
+.logo span {
+    color: #cca43b;
+}
+
+/* Navbar Hover Magic */
+.navbar-nav .nav-link {
+    font-weight: 500;
+    color: #444;
+    transition: color 0.3s ease;
+}
+.navbar-nav .nav-link:hover, .navbar-nav .nav-link.active {
+    color: #972002 !important;
+}
+.nav-item{
+    font-size: 20px;
+}
+.navbar{
+    background-color: #d4c29e;
+}
+
+/* Hero Carousel Customization */
+.carousel-item {
+    height: 90vh;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Custom Gold Button */
+.btn-gold {
+    background-color: #bb9c4e;
+    color: #fff;
+    border: none;
+    border-radius: 0;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    padding: 12px 35px;
+    transition: all 0.3s ease;
+}
+.btn-gold:hover {
+    background-color: #111;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* Decorative Heading Line */
+.heading-line {
+    width: 60px;
+    height: 2px;
+    background-color: #cca43b;
+    margin-top: 15px;
+}
+
+/* About Section Image Decor */
+.custom-about-img {
+  
+    max-width: 100%;
+    height: auto;
+}
+
+/* Service Cards Hover Animations */
+.card{
+    background-color: whitesmoke;
+
+}
+.transition-up {
+    transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+    border-bottom: 3px solid transparent !important;
+}
+.transition-up:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+    border-color: #c74d27 !important;
+}
+.icon-box {
+    width: 70px;
+    height: 70px;
+    line-height: 70px;
+    background: #fff6e0;
+    border-radius: 50%;
+}
+
+/* Contact Form Custom Form Fields */
+.custom-input:focus {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    border-color: #b35c1e  !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+}
+.letter-spacing {
+    letter-spacing: 2px;
+}
+
+footer{
+    background-color: #cc9873;
+}
